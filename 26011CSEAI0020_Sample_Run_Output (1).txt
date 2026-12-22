@@ -1,0 +1,90 @@
+
+===== BUS / TRAIN SEAT RESERVATION SYSTEM =====
+1. Display seat map and occupancy
+2. Book a seat
+3. Cancel a booking
+4. Search passenger by name
+5. Exit
+Enter your choice: 
+1. Choose a seat number
+2. Automatically assign first available seat
+Choose booking method: Enter seat number (1-40): Enter passenger name: Enter passenger age (1-120): 
+Booking successful!
+Passenger : Bhuvana Sri
+Age       : 18
+Seat No.  : 7
+
+===== BUS / TRAIN SEAT RESERVATION SYSTEM =====
+1. Display seat map and occupancy
+2. Book a seat
+3. Cancel a booking
+4. Search passenger by name
+5. Exit
+Enter your choice: 
+========== SEAT MAP ==========
+[A] = Available    [B] = Booked
+
+01[A]  02[A]  03[A]  04[A]  05[A]  
+06[A]  07[B]  08[A]  09[A]  10[A]  
+11[A]  12[A]  13[A]  14[A]  15[A]  
+16[A]  17[A]  18[A]  19[A]  20[A]  
+21[A]  22[A]  23[A]  24[A]  25[A]  
+26[A]  27[A]  28[A]  29[A]  30[A]  
+31[A]  32[A]  33[A]  34[A]  35[A]  
+36[A]  37[A]  38[A]  39[A]  40[A]  
+
+Total seats     : 40
+Booked seats    : 1
+Available seats : 39
+Occupancy       : 2.50%
+
+===== BUS / TRAIN SEAT RESERVATION SYSTEM =====
+1. Display seat map and occupancy
+2. Book a seat
+3. Cancel a booking
+4. Search passenger by name
+5. Exit
+Enter your choice: Enter passenger name to search: 
+--- Search Results ---
+Name: Bhuvana Sri | Age: 18 | Seat: 7
+
+===== BUS / TRAIN SEAT RESERVATION SYSTEM =====
+1. Display seat map and occupancy
+2. Book a seat
+3. Cancel a booking
+4. Search passenger by name
+5. Exit
+Enter your choice: Enter seat number to cancel (1-40): Cancelled booking for Bhuvana Sri (Seat 7).
+Booking cancelled successfully.
+
+===== BUS / TRAIN SEAT RESERVATION SYSTEM =====
+1. Display seat map and occupancy
+2. Book a seat
+3. Cancel a booking
+4. Search passenger by name
+5. Exit
+Enter your choice: 
+========== SEAT MAP ==========
+[A] = Available    [B] = Booked
+
+01[A]  02[A]  03[A]  04[A]  05[A]  
+06[A]  07[A]  08[A]  09[A]  10[A]  
+11[A]  12[A]  13[A]  14[A]  15[A]  
+16[A]  17[A]  18[A]  19[A]  20[A]  
+21[A]  22[A]  23[A]  24[A]  25[A]  
+26[A]  27[A]  28[A]  29[A]  30[A]  
+31[A]  32[A]  33[A]  34[A]  35[A]  
+36[A]  37[A]  38[A]  39[A]  40[A]  
+
+Total seats     : 40
+Booked seats    : 0
+Available seats : 40
+Occupancy       : 0.00%
+
+===== BUS / TRAIN SEAT RESERVATION SYSTEM =====
+1. Display seat map and occupancy
+2. Book a seat
+3. Cancel a booking
+4. Search passenger by name
+5. Exit
+Enter your choice: Thank you for using the reservation system!
